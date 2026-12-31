@@ -1,0 +1,11 @@
+# A line with the name of a style, then the style on one line that starts with "Style:".
+# The style goes at the top of every page prompt when you render. Describe the look itself.
+
+# Ink and wash
+Style: Hand-inked graphic novel art with loose, confident black brush outlines, soft blue-grey ink washes on cold-press paper, visible paper grain, and one warm accent color kept for light sources. Shadows are laid in broad wet strokes, and distant shapes fade to pale grey.
+
+# Flat color
+Style: Clean graphic novel art with even, thin dark outlines and flat, unshaded color fills in a limited palette of navy, teal, cream and golden orange. Shapes are simple and rounded, shadows are single hard-edged shapes, and backgrounds stay uncluttered.
+
+# Soft gouache
+Style: Storybook gouache with opaque, matte color, visible dry-brush edges and no outlines. Forms are built from overlapping shapes of muted blue, moss green and warm ochre, with gentle glowing light and softly textured shadows.
